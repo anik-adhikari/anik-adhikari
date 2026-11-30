@@ -211,13 +211,15 @@ Sunday                   352 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+TypeScript               13 mins             ████████████████░░░░░░░░░   63.55 % 
+Git Config               5 mins              ██████░░░░░░░░░░░░░░░░░░░   25.86 % 
+Bash                     2 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.59 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  20 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    20 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -227,7 +229,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 28/11/2026 23:53:22 UTC
+ Last Updated on 30/11/2026 00:37:40 UTC
 <!--END_SECTION:waka-->
 
 ## <img src="https://media.giphy.com/media/Vx8UvEl6jTEnZX1w1E/giphy.gif" width="50"> Random Dev Quote 
