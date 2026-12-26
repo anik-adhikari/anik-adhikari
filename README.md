@@ -211,23 +211,41 @@ Sunday                   466 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+SQL                      29 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Copilot                  0 secs              █████████████████████████   100.00 % 
+VS Code                  21 mins             ██████████████████░░░░░░░   73.03 % 
+Antigravity              7 mins              ███████░░░░░░░░░░░░░░░░░░   26.97 % 
+Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Linux                    29 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 29 mins (100.0%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 107,359 Input Tokens, 3,065 Output Tokens
+
+💵 $0.37 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 3 AI Prompts
+
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📄 Detailed Prompter — average 1,250 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 23:09:03 UTC
+ Last Updated on 26/12/2026 22:16:41 UTC
 <!--END_SECTION:waka-->
 
 ## <img src="https://media.giphy.com/media/Vx8UvEl6jTEnZX1w1E/giphy.gif" width="50"> Random Dev Quote 
